@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/api/analytics/route": "app/api/analytics/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/dashboard/club/search-players/page": "app/dashboard/club/search-players/page.js"
+}
